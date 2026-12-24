@@ -1,0 +1,5 @@
+{
+  "zeit": "07:00",
+  "tage": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
+  "modell": "claude-haiku-5-5"
+}

@@ -1,0 +1,88 @@
+name: Tagesbericht
+on:
+  schedule:
+    # Alle 30 Minuten tagsüber (UTC). bericht.py prüft, ob deine Uhrzeit erreicht ist.
+    - cron: "13,43 2-20 * * *"
+  workflow_dispatch:
+    inputs:
+      was:
+        description: Was soll passieren?
+        type: choice
+        options: [Bericht jetzt erstellen, Nur Testnachricht senden]
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: bericht
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      bericht: ${{ steps.plan.outputs.bericht }}
+      seite: ${{ steps.plan.outputs.seite }}
+      test: ${{ steps.plan.outputs.test }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - id: plan
+        name: Prüfen, was zu tun ist
+        env:
+          EREIGNIS: ${{ github.event_name }}
+          WAS: ${{ inputs.was }}
+        run: |
+          bericht=nein; seite=nein; test=nein
+          case "$EREIGNIS" in
+            push) seite=ja ;;
+            schedule) bericht=$(python bericht.py faellig) ;;
+            *) if [ "$WAS" = "Nur Testnachricht senden" ]; then test=ja; else bericht=ja; fi ;;
+          esac
+          if [ "$bericht" = ja ]; then seite=ja; fi
+          { echo "bericht=$bericht"; echo "seite=$seite"; echo "test=$test"; } >> "$GITHUB_OUTPUT"
+  bericht:
+    needs: pruefen
+    if: needs.pruefen.outputs.seite == 'ja' || needs.pruefen.outputs.test == 'ja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.seite.outputs.page_url }}
+    env:
+      PUSH_ABO: ${{ secrets.PUSH_ABO }}
+      PUSH_SCHLUESSEL: ${{ secrets.PUSH_SCHLUESSEL }}
+      KONTAKT: ${{ secrets.KONTAKT }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - if: needs.pruefen.outputs.bericht == 'ja' || needs.pruefen.outputs.test == 'ja'
+        run: pip install -q -r requirements.txt
+      - if: needs.pruefen.outputs.bericht == 'ja'
+        name: Bericht erstellen und speichern
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python bericht.py bericht
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/daten.json
+          git diff --cached --quiet || git commit -qm "Tagesbericht"
+          git pull -q --rebase && git push -q
+      - if: needs.pruefen.outputs.seite == 'ja'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: app
+      - if: needs.pruefen.outputs.seite == 'ja'
+        id: seite
+        uses: actions/deploy-pages@v5
+      - if: needs.pruefen.outputs.bericht == 'ja'
+        name: Push senden
+        run: python bericht.py push
+      - if: needs.pruefen.outputs.test == 'ja'
+        run: python bericht.py test-push

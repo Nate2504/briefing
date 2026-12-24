@@ -1,0 +1,4 @@
+push-schluessel.txt
+.venv/
+__pycache__/
+.DS_Store

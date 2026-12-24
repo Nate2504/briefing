@@ -1,0 +1,224 @@
+{
+ "zeit": "07:00",
+ "tage": [
+  "Mo",
+  "Di",
+  "Mi",
+  "Do",
+  "Fr",
+  "Sa",
+  "So"
+ ],
+ "berichte": [
+  {
+   "date": "2026-12-24",
+   "at": "12:20",
+   "news": [
+    {
+     "track": "ServiceNow",
+     "level": "hoch",
+     "title": "Kritische ServiceNow-Lücke wird ausgenutzt",
+     "text": "CVE-2026-138442 in der AI Platform erlaubt laut Berichten Codeausführung ohne Anmeldung. CISA führt sie seit 22. Dezember als aktiv ausgenutzt. Gehostete Instanzen wurden laut den Berichten von ServiceNow aktualisiert, selbst betriebene brauchen das Dezember-Update aus KB3241765.",
+     "you": {
+      "beratung": "Frag Kunden mit selbst betriebenen Instanzen heute nach ihrem Patchstand.",
+      "architektur": "Prüfe Build und Patchstand aller selbst betriebenen Instanzen gegen KB3241765.",
+      "vertrieb": "Geh aktiv auf betroffene Kunden zu und biete Hilfe an, bevor sie fragen.",
+      "grc": "Lass dir den Patchstand eurer Instanz bestätigen und dokumentiere ihn.",
+      "secops": "Prüfe Patchstand und Protokolle eurer Instanz auf Auffälligkeiten."
+     },
+     "source": "ServiceNow KB3241765",
+     "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+     "tags": [
+      "ServiceNow SecOps",
+      "ServiceNow Releases",
+      "Schwachstellen"
+     ],
+     "industries": []
+    },
+    {
+     "track": "SecOps",
+     "level": "hoch",
+     "title": "CISA meldet vier weitere ausgenutzte Lücken",
+     "text": "Neu im KEV-Katalog sind je zwei Schwachstellen in Six Apart Movable Type und Quantum CatDV Server. Einen Tag zuvor kam neben ServiceNow auch eine Lücke in Apple iOS und iPadOS hinzu.",
+     "you": {
+      "beratung": "Nutze den Fall, um den Umgang mit KEV-Einträgen im Prozess des Kunden zu prüfen.",
+      "architektur": "Zeig, wie KEV-Daten in Vulnerability Response die Priorität anheben.",
+      "vertrieb": "Guter Aufhänger für ein Gespräch über risikobasierte Priorisierung.",
+      "grc": "Prüfe, ob eure Patchfristen ausgenutzte Lücken gesondert behandeln.",
+      "secops": "Gleiche euren Bestand mit den neuen KEV-Einträgen ab."
+     },
+     "source": "CISA",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "date": "2026-12-23",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": []
+    },
+    {
+     "track": "Regulatorik USA",
+     "level": "mittel",
+     "title": "CIRCIA: Endfassung steht weiter aus",
+     "text": "Die US-Meldepflicht für kritische Infrastrukturen ist noch nicht final veröffentlicht. Laut Hall Render liegt die Regel seit 1. Oktober zur Prüfung beim Weißen Haus und könnte Anfang 2027 kommen.",
+     "you": {
+      "beratung": "Kläre mit Kunden mit US-Geschäft, ob sie unter CIRCIA fallen könnten.",
+      "architektur": "Plane Meldeabläufe so, dass Fristen später einstellbar sind.",
+      "vertrieb": "Sprich das Thema als Vorbereitung an, nicht als geltende Pflicht.",
+      "grc": "Beobachte die Veröffentlichung, nach CIRCIA musst du noch nicht melden.",
+      "secops": "Halte fest, wer bei einem Vorfall Zeitpunkte und Fakten sammelt."
+     },
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "date": "2026-12-22",
+     "tags": [
+      "CIRCIA",
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [
+      "energie",
+      "gesundheit"
+     ]
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "mittel",
+     "title": "AI Act: Neues Verbot gilt, Hochrisiko später",
+     "text": "Seit 2. Dezember 2026 sind KI-Systeme verboten, die sexualisierte Inhalte ohne Einwilligung oder Missbrauchsdarstellungen erzeugen. Hochrisiko-Pflichten nach Anhang III gelten erst ab 2. Dezember 2027.",
+     "you": {
+      "beratung": "Starte beim Kunden mit einem KI-Inventar.",
+      "architektur": "Plane, wie KI-Systeme mit Zweck, Rolle und Risikoklasse erfasst werden.",
+      "vertrieb": "Die gewonnene Zeit ist ein Argument, jetzt strukturiert anzufangen.",
+      "grc": "Prüfe eure KI-Systeme gegen das neue Verbot und aktualisiere den Zeitplan.",
+      "secops": "Kläre, welche KI-Werkzeuge in eurem Team im Einsatz sind."
+     },
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ],
+     "industries": [
+      "it"
+     ]
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "Brazil ist das aktuelle Release",
+     "text": "Fachblogs nennen als Verfügbarkeit Anfang November 2026. Hervorgehoben werden unter anderem Autonomous Engineer, eine MCP Server Console und mehr Steuerung im AI Control Tower.",
+     "you": {
+      "beratung": "Lies in den offiziellen Release Notes nach, was sich für laufende Projekte ändert.",
+      "architektur": "Prüfe Neuerungen bei IRM und SecOps und plane den Upgradetest.",
+      "vertrieb": "Such dir eine Neuerung heraus, die zu einem offenen Kundenbedarf passt.",
+      "grc": "Frag euer Plattformteam nach dem Upgradeplan und Folgen für IRM.",
+      "secops": "Frag euer Plattformteam nach dem Upgradeplan und Folgen für SecOps."
+     },
+     "source": "ServiceNow Community",
+     "url": "https://www.servicenow.com/community/upgrades-and-patching-blogs/discover-what-s-new-in-the-servicenow-brazil-release-blog-series/ba-p/3617256",
+     "tags": [
+      "ServiceNow Releases"
+     ],
+     "industries": []
+    },
+    {
+     "track": "Vertrieb",
+     "level": "info",
+     "title": "Kunden könnten nach der Aktie fragen",
+     "text": "Nach dem Kursrutsch vom 29. Oktober läuft in den USA eine Sammelklage zu Aussagen über den Auftragsbestand (cRPO). Das sind Vorwürfe, kein Urteil.",
+     "you": {
+      "beratung": "Bleib bei Fragen sachlich und verweise auf offizielle Quellen.",
+      "architektur": "Bleib bei Fragen sachlich, für die Architektur ändert sich dadurch nichts.",
+      "vertrieb": "Leg dir eine kurze, sachliche Antwort zurecht und führe zurück zum Nutzen.",
+      "grc": "Nimm die Nachricht in die Beobachtung wichtiger Lieferanten auf.",
+      "secops": "Für den laufenden Betrieb ergibt sich daraus kein Handlungsbedarf."
+     },
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "date": "2026-12-22",
+     "tags": [
+      "ServiceNow Aktie",
+      "Verkaufstechnik"
+     ],
+     "industries": [
+      "finanz"
+     ]
+    }
+   ],
+   "stock": {
+    "price": 78.08,
+    "change": -1.04,
+    "low": 74.24,
+    "high": 159.5,
+    "date": "2026-12-23",
+    "note": "Der Kurs liegt nahe am 52-Wochen-Tief.",
+    "source": "Finviz",
+    "url": "https://finviz.com/stock?t=NOW"
+   },
+   "outlook": [
+    {
+     "date": "2027-01-19",
+     "title": "HIPAA Privacy Rule wird wirksam",
+     "text": "Umsetzung überwiegend bis 19. Juli 2027. Auskunftsanfragen sind dann binnen 15 Kalendertagen zu beantworten.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "HIPAA"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "sort": "2027-01-31",
+     "label": "Anfang 2027",
+     "title": "CIRCIA-Endfassung möglich",
+     "text": "Erwartung von Hall Render, kein offizieller Termin. Wirksam frühestens etwa 60 Tage nach Veröffentlichung.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "CIRCIA"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "title": "Frist in der ServiceNow-Sammelklage",
+     "text": "Bis dahin können sich Anleger als Hauptkläger bewerben.",
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "tags": [
+      "ServiceNow Aktie"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "title": "US-Gesetz zum Austausch von Cyberdaten läuft aus",
+     "text": "Der Cybersecurity Information Sharing Act von 2015 wurde laut Hall Render nur bis zu diesem Tag verlängert.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ]
+    },
+    {
+     "date": "2027-12-02",
+     "title": "AI Act: Hochrisiko nach Anhang III",
+     "text": "Die verschobenen Pflichten beginnen. Anhang I folgt am 2. August 2028.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ]
+    },
+    {
+     "date": "2027-12-11",
+     "title": "Cyber Resilience Act gilt vollständig",
+     "text": "Die Hauptpflichten für Produkte mit digitalen Elementen greifen. Gemeldet werden muss schon seit 11. September 2026.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "tags": [
+      "Cyber Resilience Act"
+     ]
+    }
+   ],
+   "ki": true
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>GRC Briefing</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1433">
+<meta name="apple-mobile-web-app-title" content="GRC Briefing">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="p-start" hidden>
+  <p class="soft" id="st-n"></p><div class="bar"><i id="st-bar"></i></div>
+  <h1 id="st-q" tabindex="-1"></h1>
+  <p class="soft" id="st-hint"></p>
+  <div id="st-opts"></div>
+  <p id="st-msg" role="alert" hidden></p>
+  <div class="row"><button id="st-back">Zurück</button><button class="go" id="st-next">Weiter</button></div>
+  <p class="soft">Deine Antworten bleiben auf diesem Gerät.</p>
+</section>
+<main id="app" hidden>
+<section id="p-heute">
+  <h1 id="day">Dein Briefing</h1>
+  <p class="soft" id="stand">Briefing wird geladen …</p>
+  <div id="msg" role="status" hidden></div>
+  <div class="card install" hidden>
+    <h3>Hol dir die App auf den Home-Bildschirm</h3>
+    <ol><li>Öffne diese Seite in Safari und tippe auf „Teilen“. Je nach iOS-Version liegt es hinter den drei Punkten.</li><li>Wähle „Zum Home-Bildschirm“ und tippe auf „Hinzufügen“.</li><li>Öffne „GRC Briefing“ vom Home-Bildschirm.</li></ol>
+    <p>Nur so kann dir die App Push-Nachrichten schicken.</p>
+  </div>
+  <div class="card" id="ask-push" hidden>
+    <h3>Soll dein Briefing als Push-Nachricht kommen?</h3>
+    <p>Du bekommst eine Nachricht am Tag, sobald der Bericht fertig ist.</p>
+    <div class="row"><button class="go" id="ask-yes">Push einschalten</button><button id="ask-no">Später</button></div>
+  </div>
+  <div id="tiles"></div>
+  <div class="row"><button id="more" hidden></button></div>
+  <div id="stock"></div>
+  <div class="row"><label class="soft" for="arch">Archiv</label><select id="arch"></select></div>
+  <p class="soft" id="ki"></p>
+  <p class="soft">Bitte vor Entscheidungen an der Quelle prüfen. Unabhängige App, nicht von ServiceNow.</p>
+</section>
+<section id="p-ausblick" hidden>
+  <h1>Das kommt auf dich zu</h1>
+  <p class="soft">Fristen und erwartete Ereignisse aus dem neuesten Bericht. Vor Kundenterminen bitte an der Quelle prüfen.</p>
+  <ol class="time" id="time"></ol>
+</section>
+<section id="p-lernen" hidden>
+  <h1>Heute lernen</h1>
+  <p id="streak"></p><div class="bar"><i id="prog" style="width:0"></i></div>
+  <div class="lesson" id="lesson"></div>
+  <div id="training">
+  <h2>Verkaufstraining</h2>
+  <p id="objection" class="say"></p>
+  <label for="answer">Deine Antwort an den Kunden</label>
+  <textarea id="answer"></textarea>
+  <div class="row"><button class="go" id="judge">Musterantwort zeigen</button><button id="nextobj">Anderer Einwand</button></div>
+  <p class="pre" id="feedback" role="status"></p>
+  </div>
+  <h2>Alle Lektionen</h2>
+  <div class="row"><label for="track">Thema</label><select id="track"></select></div>
+  <p id="lmsg" class="soft" role="status"></p>
+  <div id="lib"></div>
+</section>
+<section id="p-bericht" hidden>
+  <h1>Dein Bericht</h1>
+  <p id="when"></p>
+  <p><a id="edit-time">Uhrzeit und Tage auf GitHub ändern</a></p>
+  <h2>Push-Nachrichten</h2>
+  <p id="pmsg" class="soft" role="status" hidden></p>
+  <div class="row"><button class="go" id="push" hidden>Push einschalten</button><button id="push-off" hidden>Ausschalten</button></div>
+  <div id="connect" class="card" hidden>
+    <h3>Einmalig verbinden</h3>
+    <ol><li>Tippe auf „Push-Code kopieren“.</li><li>Öffne <a id="secrets">die Geheimnisse deines GitHub-Projekts</a>.</li><li>Lege dort „PUSH_ABO“ an oder ändere es, füge den Code ein und speichere.</li></ol>
+    <div class="row"><button class="go" id="copy">Push-Code kopieren</button><button id="connected">Erledigt</button></div>
+    <textarea id="push-code" readonly aria-label="Push-Code" hidden></textarea>
+  </div>
+  <h2>Dein Profil</h2><div id="profile"></div>
+  <button id="edit">Profil ändern</button>
+  
+</section>
+</main>
+<nav id="nav" hidden aria-label="Bereiche"><a href="#heute">Heute</a><a href="#ausblick">Ausblick</a><a href="#lernen">Lernen</a><a href="#bericht">Bericht</a></nav>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

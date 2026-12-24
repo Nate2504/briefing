@@ -1,0 +1,152 @@
+{
+ "tags": {
+  "Regulatorik EU": [
+   "NIS2",
+   "DORA",
+   "AI Act",
+   "Cyber Resilience Act",
+   "DSGVO"
+  ],
+  "Regulatorik USA": [
+   "SEC",
+   "SOX",
+   "HIPAA",
+   "NIST",
+   "CIRCIA"
+  ],
+  "SecOps": [
+   "Schwachstellen",
+   "Sicherheitsvorfälle"
+  ],
+  "ServiceNow": [
+   "ServiceNow IRM",
+   "ServiceNow SecOps",
+   "ServiceNow Releases",
+   "ServiceNow Aktie"
+  ],
+  "Vertrieb": [
+   "Verkaufstechnik",
+   "Business Case"
+  ]
+ },
+ "regions": {
+  "eu": "Europa",
+  "usa": "USA"
+ },
+ "roles": {
+  "beratung": {
+   "label": "Prozessberatung",
+   "tags": [
+    "NIS2",
+    "DORA",
+    "AI Act",
+    "SOX",
+    "NIST",
+    "ServiceNow IRM",
+    "ServiceNow Releases"
+   ]
+  },
+  "architektur": {
+   "label": "Solution Architecture",
+   "tags": [
+    "NIS2",
+    "NIST",
+    "Schwachstellen",
+    "Sicherheitsvorfälle",
+    "ServiceNow IRM",
+    "ServiceNow SecOps",
+    "ServiceNow Releases"
+   ]
+  },
+  "vertrieb": {
+   "label": "Vertrieb und Presales",
+   "tags": [
+    "NIS2",
+    "DORA",
+    "AI Act",
+    "SEC",
+    "ServiceNow Releases",
+    "ServiceNow Aktie",
+    "Verkaufstechnik",
+    "Business Case"
+   ]
+  },
+  "grc": {
+   "label": "GRC und Compliance",
+   "tags": [
+    "NIS2",
+    "DORA",
+    "AI Act",
+    "DSGVO",
+    "SEC",
+    "SOX",
+    "NIST",
+    "CIRCIA",
+    "ServiceNow IRM"
+   ]
+  },
+  "secops": {
+   "label": "Security Operations",
+   "tags": [
+    "NIS2",
+    "Cyber Resilience Act",
+    "NIST",
+    "CIRCIA",
+    "Schwachstellen",
+    "Sicherheitsvorfälle",
+    "ServiceNow SecOps"
+   ]
+  }
+ },
+ "industries": {
+  "finanz": {
+   "label": "Banken und Versicherungen",
+   "tags": [
+    "DORA",
+    "SOX",
+    "SEC"
+   ]
+  },
+  "gesundheit": {
+   "label": "Gesundheit und Pharma",
+   "tags": [
+    "NIS2",
+    "DSGVO",
+    "HIPAA"
+   ]
+  },
+  "industrie": {
+   "label": "Industrie und Fertigung",
+   "tags": [
+    "NIS2",
+    "Cyber Resilience Act"
+   ]
+  },
+  "energie": {
+   "label": "Energie und kritische Infrastruktur",
+   "tags": [
+    "NIS2",
+    "CIRCIA"
+   ]
+  },
+  "oeffentlich": {
+   "label": "Öffentliche Verwaltung",
+   "tags": [
+    "NIS2",
+    "NIST"
+   ]
+  },
+  "it": {
+   "label": "IT und Software",
+   "tags": [
+    "Cyber Resilience Act",
+    "AI Act",
+    "DSGVO"
+   ]
+  },
+  "alle": {
+   "label": "Branchenübergreifend",
+   "tags": []
+  }
+ }
+}
