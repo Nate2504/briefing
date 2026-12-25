@@ -11,6 +11,222 @@
  ],
  "berichte": [
   {
+   "date": "2026-12-25",
+   "at": "09:55",
+   "ki": false,
+   "news": [
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: Quantum CatDV",
+     "text": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Frist für US-Behörden: 2026-12-26.",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "date": "2026-12-23"
+    },
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: Six Apart Movable Type",
+     "text": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Frist für US-Behörden: 2026-12-26.",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+     "date": "2026-12-23"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow-Aktie: CISA nimmt ausgenutzte AI-Lücke in KEV auf",
+     "text": "",
+     "tags": [
+      "Schwachstellen",
+      "ServiceNow SecOps",
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDltV2pFR3loR3lPUU56d2tPZlRoVzhXNXczcE4weWFEVlJtR29BT2RlSFlXWnFIaGZKOVlPQllXVEU1WjdSQ20zWGh0c2JENG53RmhkaF9oR0FUU05sYXNvbnd1OFhjSFBPTlVydmNiSF9sYWsybUk0ODhLMkdEOEZ3RjN6TFhuYXdPSVhCWE12cDhmYmU0eHR2S28tMWctaVFDdWpwMUxESlhZQnF5VVI4SzYybjNCVEVIMjU3Nzc?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+     "text": "",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle",
+      "ServiceNow SecOps",
+      "ServiceNow Releases"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise online",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFlEU2ZDcFIxS3pOY21OUkxITnBXbHVOU1VPeGVPMDJlRUZYUWdfNmd6akNjcDdha0MtVnU3cldENzZCRmpIck95ZkhMZk9WS19fMVRPWG1jdDlPMXhCUzZWY214YXpaV2NlMGhBNjVOMzBUS29kMjZuZzdiZ3lCVlBRXzBZeW5BczhkUHc3Z3V0eGk1SXJZbmFsSHdPTEdHWlQ4YjJOenJhNWc?oc=5",
+     "date": "2026-12-23"
+    },
+    {
+     "track": "SecOps",
+     "level": "info",
+     "title": "[UPDATE] [kritisch] Grafana: Mehrere Schwachstellen",
+     "text": "Ein Angreifer kann mehrere Schwachstellen in Grafana ausnutzen, um einen Denial of Service Angriff durchzuführen, um beliebigen Programmcode auszuführen, um seine Privilegien zu erhöhen, um Informationen offenzulegen, um einen Cross-Site Scripting Angriff durchzuführen und um Sicherheitsvorkehrungen zu umgehen.",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5496",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "S&P 500-Wert ServiceNow-Aktie: So viel Gewinn hätte ein Investment in ServiceNow von vor 10 Jahren eingebracht",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Finanzen.net",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGRROXpsRWFFUHA4YkQ3RUpWTlRIUW93U3hOU0Qwc25CT2VSUUliMFF4ZTl4bUUyNlVPVE8tRmpBdFVRM3VDdUR2QjluQmxmc3hOTTJwemxfQXR1a2RseXFxY0N0UDIxXzhTamE3eXJwRzllYTJSaXp6dktiZzNmM25sNTh3UXR6U1NsaVBUNzJ3SVV2dklURVllNlZ1dTdzMnktY1JfMHVhcXVHZk1uX0NjbW1OS3dvTmI0MTVlbzZQNnpRdlpxTDZMc2l5eVZQM2VRUmZ2R0NLMmhoTlNta21EUWtaVmR0cnh5MTNWVnYyRDg?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+     "text": "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and processor), Article 32 (Security of processing) Decision: Administrative fine keywords: Controller/processor, Fines, Basic …",
+     "tags": [
+      "DSGVO"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Europäischer Datenschutzausschuss",
+     "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+     "date": "2026-12-17"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+     "text": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance order Keywords: Controller/processor, Fines, Basic principles, Legal basis Summary of the Decision Origin of the case The …",
+     "tags": [
+      "DSGVO"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Europäischer Datenschutzausschuss",
+     "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+     "date": "2026-12-17"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "OpenAI-Chef Altman wirbt für US-AI-Behörde – EU regelt Modelle mit AI Act",
+     "text": "",
+     "tags": [
+      "AI Act"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzA0S1JzVmt1dW9PcEVGSjd6c2xmNzFqbGYyVWVKdVVWNFdvZk9raFlaMEtlSklJWU1LclRRdjVaLTlGWHdsS3JYV1FDbW5wMzExM2hlVkwwR2hCTklhVkV3Yl9HeUlVb1Z2TjhzREdPYnNySndXTHlpcVhSM3RQNlkzLW0zeDRwZnZlN01aVExqZHlZeEVxYXBnVkVHaEpmZmp4RUg3RnVLQQ?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "stock": {
+    "price": 80.26,
+    "change": 2.79,
+    "low": 74.24,
+    "high": 159.5,
+    "date": "2026-12-24",
+    "note": "",
+    "source": "ServiceNow Investor Relations",
+    "url": "https://investor.servicenow.com/"
+   },
+   "outlook": [
+    {
+     "date": "2027-01-19",
+     "title": "HIPAA Privacy Rule wird wirksam",
+     "text": "Umsetzung überwiegend bis 19. Juli 2027. Auskunftsanfragen sind dann binnen 15 Kalendertagen zu beantworten.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "HIPAA"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "sort": "2027-01-31",
+     "label": "Anfang 2027",
+     "title": "CIRCIA-Endfassung möglich",
+     "text": "Erwartung von Hall Render, kein offizieller Termin. Wirksam frühestens etwa 60 Tage nach Veröffentlichung.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "CIRCIA"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "title": "Frist in der ServiceNow-Sammelklage",
+     "text": "Bis dahin können sich Anleger als Hauptkläger bewerben.",
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "tags": [
+      "ServiceNow Aktie"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "title": "US-Gesetz zum Austausch von Cyberdaten läuft aus",
+     "text": "Der Cybersecurity Information Sharing Act von 2015 wurde laut Hall Render nur bis zu diesem Tag verlängert.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ]
+    },
+    {
+     "date": "2027-12-02",
+     "title": "AI Act: Hochrisiko nach Anhang III",
+     "text": "Die verschobenen Pflichten beginnen. Anhang I folgt am 2. August 2028.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ]
+    },
+    {
+     "date": "2027-12-11",
+     "title": "Cyber Resilience Act gilt vollständig",
+     "text": "Die Hauptpflichten für Produkte mit digitalen Elementen greifen. Gemeldet werden muss schon seit 11. September 2026.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "tags": [
+      "Cyber Resilience Act"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "at": "13:04",
    "ki": false,
