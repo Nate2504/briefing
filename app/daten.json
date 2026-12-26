@@ -11,6 +11,204 @@
  ],
  "berichte": [
   {
+   "date": "2026-12-26",
+   "at": "09:34",
+   "ki": false,
+   "news": [
+    {
+     "track": "SecOps",
+     "level": "info",
+     "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+     "text": "",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise Security",
+     "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html",
+     "date": "2026-12-25"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow: Angreifer brechen aus der Sandbox aus",
+     "text": "",
+     "tags": [
+      "Sicherheitsvorfälle",
+      "ServiceNow Releases"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "it-daily.net",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rd2NHMGQwTXZlZXNhZUp6S0oxQ0VmMEJMTVN0eU4wQUZFQUwycTFwZWNxaGlWcnRiMEpXT1EwTGZORDQtcVFEcXhLOEdSZ1pFNUpoZ2pyOFJDcWRDUUFiMktuTGtBQQ?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "S&P 500-Titel ServiceNow-Aktie: So viel Gewinn hätte ein ServiceNow-Investment von vor 10 Jahren eingefahren",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "finanzen.ch",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMElQU2liT2dZcGJwSDFuSlE3aHVVNVUyOHBZOHNnQzVFODVJampXbGhuZlQ2aWM4M2VDWS1YTEVoRzdlblVpc2lxVGdTSEUzcGFrTHJfX01QQ2k4TEZCOVNGN2tDanFfbnB3Mk5YYVpBdUZZMnJvYTYxYUF1dW43NnpnNmczSDRlWlNMalhvY3NPcE92Y3ROdmZCODdnX0RqZmV1YS03dmxsVGtlNlI4Z1NGeTNtbmhabm4zVkNKYlpTbjhTN2p4ZVdOdm00bGZuZXZZcWFrd1BUODZfbFRMeU1raVhINkQ5ZEdxeWgxRFVBRG5F?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "Die ServiceNow-Aktie (NOW) könnte nach ihrem Kursrückgang um 49 % weiterhin mit einem Aufschlag gehandelt werden",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOemV0aUl1S012VEw4ZXQ3V1MtOUpkYkc2blNlNFNOd20xSzdzUGVLalYzaGdhcmJERDVZNl94ak5peXlURkRfeGZZVHdpUHd4eXItNGxmeFZ0aDJOSVJqMDI0aGVQNHRLazItYmYtQW9xcWcyMGZ4ZG9WcmFXMXdhLUJEU3o3M2pmd3I5RWNsYkxtZGlaLUtvNk9xdWZXWWdTdm9PMFNxOWhWa1AybjU3TjZDZDFtNjlNakg0UHV1MTZVa29pR3E1MdIBzgFBVV95cUxQM1dOSl93MWpBbUlCaTd3dFRFOTU4SVFVeEVuUkQxUm1oZFNOQzdBOGJGMlg3N3RoYlJIbWFxLU1EZFFnLTh1TGVwalNtekhUUk1fM3NqS2JjTjhBVUFSNk04Yzc5UUtiT0w5MDVRNlpfVmN0RjFwcUJnMHl0a3p5M3NSaG5vZFNUX3ctODMxZXhMeTloQ2lvM0dGZV9aNVJDbkI2NDRIZld4MEVRQ2diQ3o5SkJqMEQ3VHMxMVF4bHdFd293cHVNUGhfTkNqUQ?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "SecOps",
+     "level": "info",
+     "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+     "text": "",
+     "tags": [
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise Security",
+     "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
+     "date": "2026-12-25"
+    },
+    {
+     "track": "SecOps",
+     "level": "info",
+     "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+     "text": "",
+     "tags": [
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise Security",
+     "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "Cyber Resilience Act: Herausforderungen für IoT-Hersteller",
+     "text": "",
+     "tags": [
+      "Cyber Resilience Act"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "protector.de",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXlCUl9wV2dRLU5icEw2VU01aTBrbnRNWHpZWktsQVFXYi13ekJVbno3WkMwWURtQmYya2Q3Rmt5UUx4OXRVdFlkdjY4MGVZbjhCNk5XS1JuWmJaSjZkd1VER1A3ZzZ2U3JvZVhzbHRSZ0x0bGl4UUtxUXEzbU5YYlhxMHh6UQ?oc=5",
+     "date": "2026-12-24"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "Jahreswechsel 2026/2027: IT-Verträge, Datenschutz und Löschkonzepte jetzt anpassen",
+     "text": "",
+     "tags": [
+      "DSGVO"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Anwalt.de",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFpHUzZJblZKcVZQQmhTb3NDbEpVamxtdkNCcURKTXVIbHkzX0RNeUItQTk5NkxfUTV5czBTT1pKb1UyV0NaTTl0dVJ2bmNqclNyTzRFbnBNaDJGSXM2dmRSRWlxY0ZyZmpQSnJwRjFvNjBTUVFfSG5tTlJTaTZ4S19UeEFXeG11cWp3dFYxMGlJVlA1cjlJcXRNTFZ2YXo3NTBYbjBxOGNvTW4yVlJuOXp2VmJlWE0?oc=5",
+     "date": "2026-12-24"
+    }
+   ],
+   "stock": {
+    "price": 80.26,
+    "change": 2.79,
+    "low": 74.24,
+    "high": 159.5,
+    "date": "2026-12-24",
+    "note": "",
+    "source": "ServiceNow Investor Relations",
+    "url": "https://investor.servicenow.com/"
+   },
+   "outlook": [
+    {
+     "date": "2027-01-19",
+     "title": "HIPAA Privacy Rule wird wirksam",
+     "text": "Umsetzung überwiegend bis 19. Juli 2027. Auskunftsanfragen sind dann binnen 15 Kalendertagen zu beantworten.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "HIPAA"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "sort": "2027-01-31",
+     "label": "Anfang 2027",
+     "title": "CIRCIA-Endfassung möglich",
+     "text": "Erwartung von Hall Render, kein offizieller Termin. Wirksam frühestens etwa 60 Tage nach Veröffentlichung.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "CIRCIA"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "title": "Frist in der ServiceNow-Sammelklage",
+     "text": "Bis dahin können sich Anleger als Hauptkläger bewerben.",
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "tags": [
+      "ServiceNow Aktie"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "title": "US-Gesetz zum Austausch von Cyberdaten läuft aus",
+     "text": "Der Cybersecurity Information Sharing Act von 2015 wurde laut Hall Render nur bis zu diesem Tag verlängert.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ]
+    },
+    {
+     "date": "2027-12-02",
+     "title": "AI Act: Hochrisiko nach Anhang III",
+     "text": "Die verschobenen Pflichten beginnen. Anhang I folgt am 2. August 2028.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ]
+    },
+    {
+     "date": "2027-12-11",
+     "title": "Cyber Resilience Act gilt vollständig",
+     "text": "Die Hauptpflichten für Produkte mit digitalen Elementen greifen. Gemeldet werden muss schon seit 11. September 2026.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "tags": [
+      "Cyber Resilience Act"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "at": "09:55",
    "ki": false,
