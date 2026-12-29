@@ -11,6 +11,217 @@
  ],
  "berichte": [
   {
+   "date": "2026-12-29",
+   "at": "11:55",
+   "ki": false,
+   "news": [
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: SonicWall SMA1000 Appliances",
+     "text": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability. SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating …",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+     "date": "2026-12-28"
+    },
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: Six Apart Movable Type",
+     "text": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability. Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Frist für US-Behörden: 2026-12-31.",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+     "date": "2026-12-28"
+    },
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: Rocket Software Rocket Terminal Emulator",
+     "text": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Frist für …",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+     "date": "2026-12-28"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+     "text": "",
+     "tags": [
+      "DSGVO",
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise Security",
+     "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html",
+     "date": "2026-12-28"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow Aktie: Robbins LLP wirbt nach cRPO-Vorwürfen um Anleger",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Goldesel.de",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlNGLVdKdE1kLVVKUzJXWW1Ya1ZQQmJHZ2lsNWFOWWlHMlFycjhjcWdJc29FQWwzWHNEU19hX1ZIbUZBMHNucFBxNGxWQ19oZmFTNzlmYjYzbDgyX0dDUHVldkl4TW12ZnZYYUdBOWQ0dkFDMWVYLWpZYVNHdmlXTF9jaElWLW4xVm1FRWJHLXNxUUVGYk5USjBucTh2Zw?oc=5",
+     "date": "2026-12-29"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow-Aktie: Was Deutschlands Finanz-Podcasts empfehlen",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Block-Builders.de",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Mb24ya1k2RWwwb1ZrWlR4TVZmS2c2TkxaeUhLSW5GbHgzTzAyNDNYVFo2bnpYREl2X1FqdnlmSzljQlJxcWVEN3hyU3VhWGZvc2Vzc0REQ3dZZw?oc=5",
+     "date": "2026-12-26"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "EY transforms its IT and HR experience with ServiceNow EmployeeWorks",
+     "text": "// // EY projects an estimated $50 million in IT and HR service desk savings over three years NEW YORK & SANTA CLARA, Calif.--(BUSINESS WIRE)-- ServiceNow (NYSE: NOW) today announced that EY is expanding its use of the ServiceNow AI Platform with ServiceNow EmployeeWorks, giving EY people one place to ask, act, and accomplish routine IT and HR requests from start to finish. A ServiceNow Global …",
+     "tags": [
+      "ServiceNow Releases"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "ServiceNow",
+     "url": "https://investor.servicenow.com/news/news-details/2026/EY-transforms-its-IT-and-HR-experience-with-ServiceNow-EmployeeWorks/default.aspx",
+     "date": "2026-12-17"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "NIS2 in der Praxis: Was Mittelständler 2026 jetzt rechtlich umsetzen müssen",
+     "text": "",
+     "tags": [
+      "NIS2"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Anwalt.de",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjRQSS16N2ZVWG5CdnM0bHprVXMyMEtKR2Jtb2hKZkM3eF8zdi14TU16emdpSnd6bkdFQXpqUW45UmxZNlBYaHN6NEdZZno5bDF0XzgtRm9FUGVSellyWmxmQTlEX3VTRzJYTE4yZjRnS19jNGRVMHhIVko4MndkTUVfaTVQYk51dnNYTk02bnpZdHFOUE1ybl90TW81b2YtZXpDYW5JU1pBZmRrVUhQZUlwcGt4WjNqLWFxdVI5MA?oc=5",
+     "date": "2026-12-29"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "IoT-Trends 2027: Ende der Förderung, CRA treibt Kosten",
+     "text": "",
+     "tags": [
+      "Cyber Resilience Act"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "it-daily.net",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXR6cjI2NEFqWXR1VXNjbHB1ejhOR1lBZHExSUJvRGxZX0l0MEdOM0xEVm1XZG5LZGJUN1BEdGpjN2R4WGtXc1VqaE05QjVCV2ZPYk1RNVlqYzZQVEFybFF1TXVmUi1SaXZPRV9odms5RTdkdGZqNVVjc3R4V0oxSVBmd2Z5R3Y5UkdrOFh0cw?oc=5",
+     "date": "2026-12-29"
+    }
+   ],
+   "stock": {
+    "price": 79.62,
+    "change": -0.8,
+    "low": 74.24,
+    "high": 159.5,
+    "date": "2026-12-28",
+    "note": "",
+    "source": "ServiceNow Investor Relations",
+    "url": "https://investor.servicenow.com/"
+   },
+   "outlook": [
+    {
+     "date": "2027-01-19",
+     "title": "HIPAA Privacy Rule wird wirksam",
+     "text": "Umsetzung überwiegend bis 19. Juli 2027. Auskunftsanfragen sind dann binnen 15 Kalendertagen zu beantworten.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "HIPAA"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "sort": "2027-01-31",
+     "label": "Anfang 2027",
+     "title": "CIRCIA-Endfassung möglich",
+     "text": "Erwartung von Hall Render, kein offizieller Termin. Wirksam frühestens etwa 60 Tage nach Veröffentlichung.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "CIRCIA"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "title": "Frist in der ServiceNow-Sammelklage",
+     "text": "Bis dahin können sich Anleger als Hauptkläger bewerben.",
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "tags": [
+      "ServiceNow Aktie"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "title": "US-Gesetz zum Austausch von Cyberdaten läuft aus",
+     "text": "Der Cybersecurity Information Sharing Act von 2015 wurde laut Hall Render nur bis zu diesem Tag verlängert.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ]
+    },
+    {
+     "date": "2027-12-02",
+     "title": "AI Act: Hochrisiko nach Anhang III",
+     "text": "Die verschobenen Pflichten beginnen. Anhang I folgt am 2. August 2028.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ]
+    },
+    {
+     "date": "2027-12-11",
+     "title": "Cyber Resilience Act gilt vollständig",
+     "text": "Die Hauptpflichten für Produkte mit digitalen Elementen greifen. Gemeldet werden muss schon seit 11. September 2026.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "tags": [
+      "Cyber Resilience Act"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "at": "10:42",
    "ki": false,
