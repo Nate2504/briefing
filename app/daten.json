@@ -11,6 +11,204 @@
  ],
  "berichte": [
   {
+   "date": "2027-01-01",
+   "at": "10:40",
+   "ki": false,
+   "news": [
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: Trellix HX Console",
+     "text": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability. Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Frist für US-Behörden: 2027-01-02.",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+     "date": "2026-12-30"
+    },
+    {
+     "track": "SecOps",
+     "level": "mittel",
+     "title": "Wird ausgenutzt: PaperCut NG/MF",
+     "text": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability. PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Frist für US-Behörden: 2027-01-02.",
+     "tags": [
+      "Schwachstellen"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+     "date": "2026-12-30"
+    },
+    {
+     "track": "SecOps",
+     "level": "info",
+     "title": "[NEU] [kritisch] HCL BigFix Server Automation: Mehrere Schwachstellen",
+     "text": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HCL BigFix Server Automation ausnutzen, um beliebigen Programmcode auszuführen, um Sicherheitsmechanismen zu umgehen, um Informationen offenzulegen und um einen Denial of Service herbeizuführen.",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "CERT-Bund",
+     "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5621",
+     "date": "2026-12-31"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "S&P 500-Titel ServiceNow-Aktie: So viel Verlust hätte eine Investition in ServiceNow von vor einem Jahr bedeutet",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Finanzen.net",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPc1RCXzFRWEE3Nk9PSndWdjVsdS1CMzNCemxyWk5iY2NDbzFvWUlKZkhvZGx4VmEzeTN1RWFwV3VfS0t4ZlItbDVqWnlEZ3pkb09LZ3dva2hQRzFLXzV2WWswRzJ4MmJjQXNST0ZQRldXeTN1cTEwS1V0UDdjV0FXaURPX2NvZkNXdFA5OWNhSS03Ul94bzhITWExTXZYX1h6V0hXT2Yydl9KQVpuYzBGX1ZzdEdNVG82S0ZQMC1FTnd4a0JkOGhSdWtZS0pwTzV2OUd3THJDM2lwSmYzU3JiNHpfVGtncUpBU3JCSHhRVjJHLXB3N0E?oc=5",
+     "date": "2026-12-31"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow Aktienanalyse: Umsatz plus 21 Prozent, Aktie minus 48 Prozent – wie viel KI-Angst steckt schon im Kurs?",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3JtaXktVW1IVzRxWmh5cl9MNldvSGs4OG5mVHp5M2NQZ0J5UGZjZHNwZkczYXZUa3NMekVRaC00UWZBd0Y3U3RISVlUUVAyNVYzblNQTHloVkhZZG5Jd1dkV2dOZDREY1pWc25tVmdpVTllWk9JbGx4UVNfQkRFMTdlYjNYcVlqYmw5TmVXTnFEV2xoNWdsZU9XTGdtTVVLTXBVMXNLQlFtX2FHVFM4?oc=5",
+     "date": "2026-12-31"
+    },
+    {
+     "track": "ServiceNow",
+     "level": "info",
+     "title": "ServiceNow Aktie Prognose: Konsens-Kursziel 147 Dollar bei 80 Dollar Kurs, Einzelziele von 70 bis 165 – wer hat nach 48 Prozent Minus recht?",
+     "text": "",
+     "tags": [
+      "ServiceNow Releases",
+      "ServiceNow Aktie"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFZiNXhUOHNaOFhIeE9keTBZc3hzVExBQXh1c3lTejhBWFA3Mi0zWjdLN2RpSHE4WXdRdW8yNlQ3U1k4ZDd1c3ZPTlJ5REdDczNFX1hzS2xCZElXYldSS3VnM3ZDYXVCN1RRZWxqSjRyaWpwaEVRRzZlc3g2MjU3NUduMGFfdDNFcFRFSzBONFdfVklWVTdDbGhtTFUyb2wwaGpadHJn?oc=5",
+     "date": "2026-12-31"
+    },
+    {
+     "track": "Regulatorik EU",
+     "level": "info",
+     "title": "End of year message from EDPB Chair Anu Talus",
+     "text": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need to uphold data protection as a pillar of trust in our interconnected world. Against this backdrop, the European Data …",
+     "tags": [
+      "DSGVO"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "Europäischer Datenschutzausschuss",
+     "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+     "date": "2026-12-18"
+    },
+    {
+     "track": "Regulatorik USA",
+     "level": "info",
+     "title": "NIST verkürzt Fristen: Aus für P-256 und Ed25519 bereits Ende 2027",
+     "text": "",
+     "tags": [
+      "NIST"
+     ],
+     "industries": [],
+     "you": {},
+     "source": "heise Security",
+     "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "stock": {
+    "price": 81.63,
+    "change": 0.75,
+    "low": 74.24,
+    "high": 159.5,
+    "date": "2026-12-31",
+    "note": "",
+    "source": "ServiceNow Investor Relations",
+    "url": "https://investor.servicenow.com/"
+   },
+   "outlook": [
+    {
+     "date": "2027-01-19",
+     "title": "HIPAA Privacy Rule wird wirksam",
+     "text": "Umsetzung überwiegend bis 19. Juli 2027. Auskunftsanfragen sind dann binnen 15 Kalendertagen zu beantworten.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "HIPAA"
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "sort": "2027-01-31",
+     "label": "Anfang 2027",
+     "title": "CIRCIA-Endfassung möglich",
+     "text": "Erwartung von Hall Render, kein offizieller Termin. Wirksam frühestens etwa 60 Tage nach Veröffentlichung.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "CIRCIA"
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "title": "Frist in der ServiceNow-Sammelklage",
+     "text": "Bis dahin können sich Anleger als Hauptkläger bewerben.",
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425715/32719/en/now-class-action-notice-robbins-llp-reminds-investors-of-the-lead-plaintiff-deadline-in-the-servicenow-inc-class-action-lawsuit.html",
+     "tags": [
+      "ServiceNow Aktie"
+     ]
+    },
+    {
+     "date": "2027-03-19",
+     "title": "US-Gesetz zum Austausch von Cyberdaten läuft aus",
+     "text": "Der Cybersecurity Information Sharing Act von 2015 wurde laut Hall Render nur bis zu diesem Tag verlängert.",
+     "source": "Hall Render",
+     "url": "https://hallrender.com/2026/12/22/looking-ahead-to-2027-what-health-care-leaders-need-to-know-about-privacy-cybersecurity-and-ai/",
+     "tags": [
+      "Schwachstellen",
+      "Sicherheitsvorfälle"
+     ]
+    },
+    {
+     "date": "2027-12-02",
+     "title": "AI Act: Hochrisiko nach Anhang III",
+     "text": "Die verschobenen Pflichten beginnen. Anhang I folgt am 2. August 2028.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "tags": [
+      "AI Act"
+     ]
+    },
+    {
+     "date": "2027-12-11",
+     "title": "Cyber Resilience Act gilt vollständig",
+     "text": "Die Hauptpflichten für Produkte mit digitalen Elementen greifen. Gemeldet werden muss schon seit 11. September 2026.",
+     "source": "EU-Kommission",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "tags": [
+      "Cyber Resilience Act"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "at": "10:19",
    "ki": false,
